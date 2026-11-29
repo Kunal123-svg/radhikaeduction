@@ -1,463 +1,357 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TELUGU TRADER RADHIKA ™[Original]</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Gokul Chhabra - Stock Market Learning Community</title>
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1074447452313669');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1074447452313669&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
 
-fbq('init', '2117731788845775');
-fbq('track', 'PageView');
-</script>
-
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2117731788845775&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Meta Pixel Code -->
-
-<style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-}
-
-body{
-    background-color:#0b0e14;
-    color:#ffffff;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    min-height:100vh;
-    padding:15px;
-}
-
-.container{
-    width:100%;
-    max-width:420px;
-    display:flex;
-    flex-direction:column;
-    gap:16px;
-}
-
-/* Header Section */
-.header-card{
-    background:linear-gradient(135deg,#4f39f6 0%,#1a1b4b 50%,#0d9488 100%);
-    border-radius:28px;
-    padding:24px 20px 28px 20px;
-    text-align:center;
-    position:relative;
-    overflow:hidden;
-    box-shadow:0 10px 30px rgba(0,0,0,0.5);
-}
-
-.top-bar{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    margin-bottom:15px;
-    font-size:11px;
-    font-weight:600;
-    letter-spacing:0.5px;
-}
-
-.tag-stock{
-    background:rgba(255,255,255,0.15);
-    padding:4px 10px;
-    border-radius:20px;
-    color:#e0e7ff;
-    backdrop-filter:blur(5px);
-}
-
-.tag-trusted{
-    color:#cbd5e1;
-    display:flex;
-    align-items:center;
-    gap:4px;
-}
-
-.avatar-wrapper{
-    width:80px;
-    height:80px;
-    margin:0 auto 12px auto;
-    border-radius:50%;
-    padding:3px;
-    background:linear-gradient(135deg,#38bdf8,#818cf8);
-}
-
-.avatar{
-    width:100%;
-    height:100%;
-    border-radius:50%;
-    object-fit:cover;
-    background:#1e293b;
-}
-
-.main-title{
-    font-size:24px;
-    font-weight:900;
-    letter-spacing:1px;
-    color:#ffffff;
-    margin-bottom:2px;
-}
-
-.sub-title{
-    font-size:11px;
-    color:#93c5fd;
-    letter-spacing:2px;
-    font-weight:700;
-    margin-bottom:12px;
-}
-
-.hero-text{
-    font-size:14px;
-    color:#e2e8f0;
-    line-height:1.4;
-    font-weight:500;
-}
-
-.hero-text span{
-    color:#fde047;
-    font-weight:700;
-}
-
-/* Telegram Button with Blinking Light */
-.btn-telegram{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    background:linear-gradient(90deg,#ff7e5f,#feb47b);
-    color:#ffffff;
-    text-decoration:none;
-    padding:14px;
-    border-radius:50px;
-    box-shadow:0 4px 20px rgba(255,126,95,0.4);
-    transition:transform 0.2s,box-shadow 0.2s;
-    position:relative;
-    overflow:hidden;
-    isolation:isolate;
-}
-
-.btn-telegram::before{
-    content:"";
-    position:absolute;
-    top:0;
-    left:-70%;
-    width:45%;
-    height:100%;
-    background:linear-gradient(
-        90deg,
-        transparent,
-        rgba(255,255,255,0.85),
-        transparent
-    );
-    transform:skewX(-22deg);
-    animation:buttonShine 2s ease-in-out infinite;
-    pointer-events:none;
-    z-index:-1;
-}
-
-@keyframes buttonShine{
-    0%{left:-70%;}
-    60%,100%{left:130%;}
-}
-
-.btn-telegram:active{
-    transform:scale(0.98);
-}
-
-.btn-title{
-    font-size:18px;
-    font-weight:800;
-    display:flex;
-    align-items:center;
-    gap:8px;
-}
-
-.btn-subtitle{
-    font-size:11px;
-    opacity:0.9;
-    margin-top:2px;
-}
-
-/* Stats Section */
-.stats-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:10px;
-}
-
-.stat-card{
-    background:#131927;
-    border:1px solid #1e293b;
-    border-radius:16px;
-    padding:15px 10px;
-    text-align:center;
-}
-
-.stat-val{
-    font-size:20px;
-    font-weight:800;
-    color:#f59e0b;
-}
-
-.stat-icon{
-    font-size:20px;
-    margin-bottom:2px;
-}
-
-.stat-lbl{
-    font-size:10px;
-    color:#94a3b8;
-    font-weight:700;
-    margin-top:4px;
-    letter-spacing:0.5px;
-}
-
-/* Cards Grid */
-.feature-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:10px;
-}
-
-.feature-card{
-    background:#131927;
-    border:1px solid #1e293b;
-    border-radius:14px;
-    padding:12px 14px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-}
-
-.feature-left{
-    display:flex;
-    align-items:center;
-    gap:8px;
-    font-size:12px;
-    font-weight:600;
-    color:#e2e8f0;
-}
-
-.badge{
-    font-size:9px;
-    font-weight:800;
-    padding:3px 6px;
-    border-radius:6px;
-    letter-spacing:0.5px;
-}
-
-.badge-live{background:rgba(234,179,8,0.2);color:#eab308;}
-.badge-core{background:rgba(239,68,68,0.2);color:#ef4444;}
-.badge-pro{background:rgba(168,85,247,0.2);color:#a855f7;}
-.badge-safe{background:rgba(34,197,94,0.2);color:#22c55e;}
-.badge-grow{background:rgba(59,130,246,0.2);color:#3b82f6;}
-
-/* Offer Section */
-.offer-section{
-    background:#131927;
-    border:1px solid #1e293b;
-    border-radius:18px;
-    padding:16px;
-}
-
-.offer-title{
-    font-size:11px;
-    font-weight:800;
-    color:#818cf8;
-    text-align:center;
-    letter-spacing:1.5px;
-    margin-bottom:12px;
-}
-
-.offer-list{
-    display:flex;
-    flex-direction:column;
-    gap:10px;
-}
-
-.offer-item{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:4px 0;
-}
-
-.offer-info{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    font-size:13px;
-    font-weight:600;
-    color:#cbd5e1;
-}
-
-/* Footer */
-.footer-text{
-    text-align:center;
-    font-size:12px;
-    color:#64748b;
-    margin-top:5px;
-}
-
-.footer-text a{
-    color:#f59e0b;
-    text-decoration:none;
-    font-weight:600;
-}
-
-@media(prefers-reduced-motion:reduce){
-    .btn-telegram::before{
-        animation:none;
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
     }
-}
-</style>
-</head>
 
+    body {
+      background-color: #050608;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 14px 12px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 390px;
+      background: linear-gradient(180deg, #0b0d10 0%, #07080a 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 26px;
+      padding: 24px 20px 22px;
+      text-align: center;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.85);
+    }
+
+    /* Profile Logo Ring */
+    .avatar-ring {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(135deg, #f6d365 0%, #d4af37 50%, #9a771c 100%);
+      box-shadow: 0 0 22px rgba(246, 211, 101, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background-color: #111318;
+      border: 2px solid #0b0d10;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .avatar-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .avatar-fallback {
+      font-size: 24px;
+      font-weight: 600;
+      color: #f3c84b;
+      letter-spacing: 0.5px;
+    }
+
+    /* Headings */
+    .title {
+      font-size: 22px;
+      font-weight: 600;
+      color: #f3c84b;
+      letter-spacing: 0.2px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 15.5px;
+      font-weight: 500;
+      color: #f1f3f5;
+      line-height: 1.4;
+      margin-bottom: 22px;
+    }
+
+    /* Primary Blue Telegram Button */
+    .btn-telegram {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 15px 16px;
+      background: linear-gradient(180deg, #27a7e7 0%, #168acd 100%);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 16px;
+      box-shadow: 0 0 24px rgba(34, 158, 217, 0.45);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      margin-bottom: 16px;
+      cursor: pointer;
+    }
+
+    .btn-telegram:active {
+      transform: scale(0.98);
+    }
+
+    /* Secondary Gold Outline Pill */
+    .btn-trusted {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      padding: 13px 14px;
+      background: #090a0d;
+      border: 1.5px solid #e0b841;
+      color: #f4f4f6;
+      font-size: 14.5px;
+      font-weight: 500;
+      text-decoration: none;
+      border-radius: 14px;
+      box-shadow: 0 0 18px rgba(224, 184, 65, 0.22);
+      transition: transform 0.15s ease;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+
+    .btn-trusted:active {
+      transform: scale(0.98);
+    }
+
+    /* Feature Lines */
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 20px;
+    }
+
+    .feature-item {
+      font-size: 14px;
+      font-weight: 400;
+      color: #e4e6eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    /* Disclaimer */
+    .disclaimer {
+      font-size: 11.5px;
+      font-weight: 400;
+      color: #8e939e;
+      margin-bottom: 18px;
+    }
+
+    /* Purple-Pink Footer Box */
+    .footer-banner {
+      display: block;
+      width: 100%;
+      padding: 14px 12px;
+      border-radius: 16px;
+      background: linear-gradient(90deg, #6d3df2 0%, #b942d8 52%, #e6499d 100%);
+      box-shadow: 0 0 24px rgba(168, 65, 224, 0.35);
+      text-decoration: none;
+      color: #ffffff;
+      transition: transform 0.15s ease;
+      cursor: pointer;
+    }
+
+    .footer-banner:active {
+      transform: scale(0.98);
+    }
+
+    .footer-top {
+      font-size: 13.5px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+
+    .footer-top span {
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    .footer-sub {
+      font-size: 12.5px;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.92);
+    }
+  </style>
+</head>
 <body>
 
-<div class="container">
-
-    <!-- Header Card -->
-    <div class="header-card">
-        <div class="top-bar">
-            <span class="tag-stock">• STOCK MARKET</span>
-            <span class="tag-trusted">🛡 Trusted</span>
-        </div>
-
-        <div class="avatar-wrapper">
-            <img src="logo.png" class="avatar" alt="TELUGU TRADER RADHIKA">
-        </div>
-
-        <h1 class="main-title">TELUGU TRADER RADHIKA</h1>
-        <div class="sub-title">™ [ORIGINAL]</div>
-
-        <p class="hero-text">
-            <span>📈 Expert insights & live signals</span> — trade smarter, earn bigger.
-        </p>
+  <main class="card">
+    <!-- Logo Image (Upload logo.png in same folder) -->
+    <div class="avatar-ring">
+      <div class="avatar-inner">
+        <img
+          src="logo.png"
+          alt="Logo"
+          onerror="this.style.display='none'; document.getElementById('fallbackInitials').style.display='flex';"
+        />
+        <span id="fallbackInitials" class="avatar-fallback" style="display:none;">GC</span>
+      </div>
     </div>
 
-    <!-- Telegram Button 1 -->
-    <a href="https://t.me/+Dwz4u9asvyM1OWVl"
-       class="btn-telegram telegram-link">
-        <div class="btn-title">📲 Join Telegram Channel</div>
-        <div class="btn-subtitle">Get free market tips & trading signals</div>
+    <h1 class="title">Gokul Chhabra</h1>
+    <p class="subtitle">📊 Stock Market Learning<br />Community</p>
+
+    <!-- Primary Telegram CTA -->
+    <a
+      href="https://t.me/+E4gpuv45g640NjI9"
+      class="btn-telegram"
+      data-action="telegram_join"
+      rel="noopener noreferrer"
+    >
+      🚀 Join Our Telegram Group
     </a>
 
-    <!-- Stats Grid -->
-    <div class="stats-grid">
-        <div class="stat-card">
-            <div class="stat-val">89%</div>
-            <div class="stat-lbl">WIN RATE</div>
-        </div>
-        <div class="stat-card">
-            <div class="stat-icon">📊</div>
-            <div class="stat-lbl">LIVE CALLS</div>
-        </div>
-        <div class="stat-card">
-            <div class="stat-val">24/7</div>
-            <div class="stat-lbl">SUPPORT</div>
-        </div>
-    </div>
-
-    <!-- Features Grid -->
-    <div class="feature-grid">
-        <div class="feature-card">
-            <div class="feature-left">📊 Nifty & BankNifty</div>
-            <span class="badge badge-live">LIVE</span>
-        </div>
-        <div class="feature-card">
-            <div class="feature-left">🎯 Entry · SL · Target</div>
-            <span class="badge badge-core">CORE</span>
-        </div>
-        <div class="feature-card">
-            <div class="feature-left">📈 Option Chain Analysis</div>
-            <span class="badge badge-pro">PRO</span>
-        </div>
-        <div class="feature-card">
-            <div class="feature-left">🛡 Risk Management</div>
-            <span class="badge badge-safe">SAFE</span>
-        </div>
-    </div>
-
-    <!-- What We Offer Section -->
-    <div class="offer-section">
-        <div class="offer-title">🏛 WHAT WE OFFER</div>
-        <div class="offer-list">
-            <div class="offer-item">
-                <div class="offer-info">📊 Live Market Analysis</div>
-                <span class="badge badge-live">LIVE</span>
-            </div>
-            <div class="offer-item">
-                <div class="offer-info">🎯 Trading Calls with Setup</div>
-                <span class="badge badge-pro">PRO</span>
-            </div>
-            <div class="offer-item">
-                <div class="offer-info">📈 Option Buying & Selling</div>
-                <span class="badge badge-grow">GROW</span>
-            </div>
-            <div class="offer-item">
-                <div class="offer-info">🛡 Capital Protection Tips</div>
-                <span class="badge badge-safe">SAFE</span>
-            </div>
-        </div>
-    </div>
-
-    <!-- Telegram Button 2 -->
-    <a href="https://t.me/+Dwz4u9asvyM1OWVl"
-       class="btn-telegram telegram-link">
-        <div class="btn-title">📲 Join Telegram Channel</div>
-        <div class="btn-subtitle">Get free market tips & trading signals</div>
+    <!-- Trusted Badge CTA -->
+    <a
+      href="https://t.me/+E4gpuv45g640NjI9"
+      class="btn-trusted"
+      data-action="telegram_join"
+      rel="noopener noreferrer"
+    >
+      🔥 India's Trusted Learning Group
     </a>
 
-    <!-- Footer -->
-    <div class="footer-text">
-        <span id="redirect-message">Opening Telegram in 7 seconds...</span>
+    <!-- Highlights -->
+    <div class="features">
+      <div class="feature-item">🎯 Live Educational Sessions</div>
+      <div class="feature-item">📘 Learn Stocks · Indices · Concepts</div>
+      <div class="feature-item">🚀 Join Free Community Today</div>
     </div>
 
-</div>
+    <p class="disclaimer">Educational purpose only. No investment advice.</p>
 
-<!-- Automatic 7-second redirect -->
-<script>
-(function(){
-    var telegramURL = "https://t.me/+Dwz4u9asvyM1OWVl";
-    var remaining = 7;
-    var message = document.getElementById("redirect-message");
+    <!-- Kunal Agency Link -->
+    <a
+      href="https://t.me/+jE7sEbzR23gwM2U1"
+      class="footer-banner"
+      data-action="kunal_agency"
+      rel="noopener noreferrer"
+    >
+      <div class="footer-top">🔥 Ads Managed By <span>Kunal</span></div>
+      <div class="footer-sub">· Instant Growth 🚀</div>
+    </a>
+  </main>
 
-    var countdown = setInterval(function(){
-        remaining--;
+  <script>
+    (function () {
+      var humanInteracted = false;
+      var lastFiredTime = 0;
 
-        if(remaining > 0){
-            message.textContent =
-                "Opening Telegram in " + remaining + " seconds...";
-        }else{
-            clearInterval(countdown);
-            message.textContent = "Opening Telegram...";
-            window.location.href = telegramURL;
+      // Detect genuine human touch / scroll / mouse movement
+      ['touchstart', 'pointerdown', 'mousemove', 'scroll', 'keydown'].forEach(function (evt) {
+        window.addEventListener(evt, function () {
+          humanInteracted = true;
+        }, { once: true, passive: true });
+      });
+
+      function isLikelyBot() {
+        var ua = navigator.userAgent || '';
+        if (navigator.webdriver) return true;
+        if (/HeadlessChrome|PhantomJS|SlimerJS|puppeteer|playwright|selenium|bot|crawl|spider|slurp|facebookexternalhit|Facebot/i.test(ua)) {
+          return true;
         }
-    },1000);
+        if (window.innerWidth === 0 || window.innerHeight === 0) return true;
+        return false;
+      }
 
-    document.querySelectorAll(".telegram-link").forEach(function(button){
-        button.addEventListener("click",function(){
-            clearInterval(countdown);
-        });
-    });
-})();
-</script>
+      function handleTrackedRedirect(e) {
+        e.preventDefault();
+        var targetUrl = this.getAttribute('href');
+        var actionType = this.getAttribute('data-action');
+        var now = Date.now();
+
+        // Block automated/bot clicks and rapid duplicate clicks
+        if (!e.isTrusted || isLikelyBot()) {
+          return;
+        }
+
+        if (now - lastFiredTime < 2500) {
+          window.location.href = targetUrl;
+          return;
+        }
+        lastFiredTime = now;
+
+        // Fire Meta Pixel Events only for real human clicks
+        if (typeof window.fbq === 'function' && (humanInteracted || e.pointerType !== '')) {
+          try {
+            if (actionType === 'telegram_join') {
+              fbq('track', 'Lead', {
+                content_name: 'Telegram Channel Join',
+                content_category: 'Stock Market Learning Community'
+              });
+              fbq('trackCustom', 'TelegramJoin', {
+                destination: 'Gokul_Telegram'
+              });
+            } else if (actionType === 'kunal_agency') {
+              fbq('trackCustom', 'KunalAgencyClick', {
+                agency: 'Kunal'
+              });
+            }
+          } catch (err) {}
+        }
+
+        // Wait 280ms so Meta Pixel network request completes before leaving page
+        setTimeout(function () {
+          window.location.href = targetUrl;
+        }, 280);
+      }
+
+      var trackedLinks = document.querySelectorAll('a[data-action]');
+      trackedLinks.forEach(function (link) {
+        link.addEventListener('click', handleTrackedRedirect);
+      });
+    })();
+  </script>
 
 </body>
 </html>
